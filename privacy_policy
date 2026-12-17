@@ -17,7 +17,6 @@ If you choose to enable overnight sound detection, the app uses your device micr
 Permissions
 - Microphone: only for optional overnight sound detection, as described above.
 - Notifications, exact alarms, and full-screen intent: so your wake-up alarm can ring on time and be shown when it fires.
-- Foreground service: so ambient sound playback and, when you enable it, overnight sound detection can continue while the app is in the background.
 
 Export and deletion
 You can export your sleep sessions to CSV from within the app. You can erase your locally stored app data from Settings in the app, or by clearing the app's storage / uninstalling the app through your device settings. Because we do not hold your sleep data on our servers, there is no server copy for us to delete.

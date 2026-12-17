@@ -1,0 +1,35 @@
+Privacy Policy
+
+Sleep Tracker: Sounds & Alarm (package: com.kaplarlabs.sleeptracker)
+Developer: Kaplar Labs
+Effective date: 17 December 2026
+Contact: kaplarlabs@gmail.com
+
+Summary
+Sleep Tracker: Sounds & Alarm is designed to work offline. We do not collect, sell, or share your personal data. The app has no account system, no advertising, and no cloud database for your sleep records.
+
+Data stored on your device
+Sleep sessions, sleep notes and check-ins, alarm settings, sound-mixer preferences, and related insights are stored locally on your device. This information is not transmitted to Kaplar Labs or to third parties by the app.
+
+Microphone and overnight sound detection
+If you choose to enable overnight sound detection, the app uses your device microphone to analyse sounds such as snoring and night disturbances. This analysis happens on your device. Audio is not uploaded to Kaplar Labs. You can decline or revoke microphone permission at any time in your device settings; the related detection feature will then not work.
+
+Permissions
+- Microphone: only for optional overnight sound detection, as described above.
+- Notifications, exact alarms, and full-screen intent: so your wake-up alarm can ring on time and be shown when it fires.
+- Foreground service: so ambient sound playback and, when you enable it, overnight sound detection can continue while the app is in the background.
+
+Export and deletion
+You can export your sleep sessions to CSV from within the app. You can erase your locally stored app data from Settings in the app, or by clearing the app's storage / uninstalling the app through your device settings. Because we do not hold your sleep data on our servers, there is no server copy for us to delete.
+
+Children
+The app is not directed at children and does not knowingly collect personal information from children.
+
+Health disclaimer
+This app is for relaxation and general sleep wellness tracking. It is not a medical device and is not intended for medical diagnosis, clinical treatment, or sleep disorder monitoring.
+
+Changes to this policy
+If this policy changes, the updated version will be published at the same privacy policy URL with a new effective date.
+
+Contact
+Questions about this policy: kaplarlabs@gmail.com
